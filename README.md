@@ -4,10 +4,6 @@
 
 **Personal Financial Plan for Purchasing a Home and Achieving Financial Stability by Age 35**
 
-## Project Type
-
-Personal Project
-
 ## Created By
 
 **Niket Shah**
