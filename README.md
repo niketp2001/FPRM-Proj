@@ -7,8 +7,6 @@
 ## Team Members
 
 - Niket Shah
-- Priyanshi Goyani
-- Smit Dayani
 
 ## Project Overview
 
