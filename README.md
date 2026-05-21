@@ -4,9 +4,13 @@
 
 **Personal Financial Plan for Purchasing a Home and Achieving Financial Stability by Age 35**
 
-## Team Members
+## Project Type
 
-- Niket Shah
+Personal Project
+
+## Created By
+
+**Niket Shah**
 
 ## Project Overview
 
@@ -115,7 +119,7 @@ The financial plan considers major economic factors, including:
 
 ## Conclusion
 
-This project shows that a 25-year-old professional can realistically purchase a **$700,000 home by age 35** through disciplined budgeting, diversified investing, debt reduction, and structured long-term financial planning.
+This personal project shows that a 25-year-old professional can realistically purchase a **$700,000 home by age 35** through disciplined budgeting, diversified investing, debt reduction, and structured long-term financial planning.
 
 The plan emphasizes financial stability, responsible debt management, risk protection, and long-term wealth building.
 
